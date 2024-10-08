@@ -7,16 +7,26 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5DB062F92CB5521900B4C1D3 /* Sunflower.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DB062F82CB5521900B4C1D3 /* Sunflower.json */; };
+		5DB062FB2CB5524700B4C1D3 /* objectID- 485308.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DB062FA2CB5524700B4C1D3 /* objectID- 485308.json */; };
+		5DB062FD2CB552B300B4C1D3 /* ArtObjectResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB062FC2CB552B300B4C1D3 /* ArtObjectResponse.swift */; };
+		5DB063192CB55D0400B4C1D3 /* ArtObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB063182CB55D0400B4C1D3 /* ArtObject.swift */; };
+		5DB0631B2CB55E6A00B4C1D3 /* ArtViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB0631A2CB55E6A00B4C1D3 /* ArtViewModel.swift */; };
+		5DB0631D2CB568DA00B4C1D3 /* ArtListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB0631C2CB568DA00B4C1D3 /* ArtListView.swift */; };
 		CE75F2712C8B1501001AD0A3 /* KunstmuseumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F2702C8B1501001AD0A3 /* KunstmuseumApp.swift */; };
-		CE75F2732C8B1501001AD0A3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F2722C8B1501001AD0A3 /* ContentView.swift */; };
 		CE75F2752C8B1502001AD0A3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE75F2742C8B1502001AD0A3 /* Assets.xcassets */; };
 		CE75F2782C8B1502001AD0A3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE75F2772C8B1502001AD0A3 /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		5DB062F82CB5521900B4C1D3 /* Sunflower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Sunflower.json; sourceTree = "<group>"; };
+		5DB062FA2CB5524700B4C1D3 /* objectID- 485308.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "objectID- 485308.json"; sourceTree = "<group>"; };
+		5DB062FC2CB552B300B4C1D3 /* ArtObjectResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtObjectResponse.swift; sourceTree = "<group>"; };
+		5DB063182CB55D0400B4C1D3 /* ArtObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtObject.swift; sourceTree = "<group>"; };
+		5DB0631A2CB55E6A00B4C1D3 /* ArtViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtViewModel.swift; sourceTree = "<group>"; };
+		5DB0631C2CB568DA00B4C1D3 /* ArtListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtListView.swift; sourceTree = "<group>"; };
 		CE75F26D2C8B1501001AD0A3 /* Kunstmuseum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kunstmuseum.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE75F2702C8B1501001AD0A3 /* KunstmuseumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KunstmuseumApp.swift; sourceTree = "<group>"; };
-		CE75F2722C8B1501001AD0A3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		CE75F2742C8B1502001AD0A3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		CE75F2772C8B1502001AD0A3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -32,6 +42,40 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		5D529A662CB54E4B00E43B77 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5DB0631C2CB568DA00B4C1D3 /* ArtListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5D529A672CB54E5300E43B77 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5DB062FC2CB552B300B4C1D3 /* ArtObjectResponse.swift */,
+				5DB063182CB55D0400B4C1D3 /* ArtObject.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5D529A682CB54E5800E43B77 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5DB0631A2CB55E6A00B4C1D3 /* ArtViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		5DB062F72CB551F700B4C1D3 /* JSON's */ = {
+			isa = PBXGroup;
+			children = (
+				5DB062F82CB5521900B4C1D3 /* Sunflower.json */,
+				5DB062FA2CB5524700B4C1D3 /* objectID- 485308.json */,
+			);
+			path = "JSON's";
+			sourceTree = "<group>";
+		};
 		CE75F2642C8B1501001AD0A3 = {
 			isa = PBXGroup;
 			children = (
@@ -52,7 +96,10 @@
 			isa = PBXGroup;
 			children = (
 				CE75F2702C8B1501001AD0A3 /* KunstmuseumApp.swift */,
-				CE75F2722C8B1501001AD0A3 /* ContentView.swift */,
+				5DB062F72CB551F700B4C1D3 /* JSON's */,
+				5D529A682CB54E5800E43B77 /* ViewModels */,
+				5D529A672CB54E5300E43B77 /* Models */,
+				5D529A662CB54E4B00E43B77 /* Views */,
 				CE75F2742C8B1502001AD0A3 /* Assets.xcassets */,
 				CE75F2762C8B1502001AD0A3 /* Preview Content */,
 			);
@@ -127,6 +174,8 @@
 			files = (
 				CE75F2782C8B1502001AD0A3 /* Preview Assets.xcassets in Resources */,
 				CE75F2752C8B1502001AD0A3 /* Assets.xcassets in Resources */,
+				5DB062FB2CB5524700B4C1D3 /* objectID- 485308.json in Resources */,
+				5DB062F92CB5521900B4C1D3 /* Sunflower.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -137,8 +186,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CE75F2732C8B1501001AD0A3 /* ContentView.swift in Sources */,
+				5DB0631B2CB55E6A00B4C1D3 /* ArtViewModel.swift in Sources */,
+				5DB062FD2CB552B300B4C1D3 /* ArtObjectResponse.swift in Sources */,
+				5DB063192CB55D0400B4C1D3 /* ArtObject.swift in Sources */,
 				CE75F2712C8B1501001AD0A3 /* KunstmuseumApp.swift in Sources */,
+				5DB0631D2CB568DA00B4C1D3 /* ArtListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -277,8 +329,9 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -286,9 +339,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "de.syntax-institut.Kunstmuseum";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -305,8 +362,9 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -314,9 +372,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "de.syntax-institut.Kunstmuseum";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
