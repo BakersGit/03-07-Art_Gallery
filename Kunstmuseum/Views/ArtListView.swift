@@ -13,10 +13,8 @@ struct ArtListView: View {
     
     var body: some View {
         
- //       Text(object.artistDisplayName)
-  //          .font(.subheadline)
-  //          .fontWeight(.bold)
-        
+
+    
         List(viewModel.artObjects) { object in
             VStack(alignment: .center) {
                 AsyncImage(url: URL( string: object.primaryImage ?? "" )) { image in
@@ -32,6 +30,9 @@ struct ArtListView: View {
                 }
                 Text(object.title)
                     .padding(.top, 15)
+                Text(object.artistDisplayName.isEmpty ? "- Künstler unbekannt -" : "- \(object.artistDisplayName) -")
+                     .font(.subheadline)
+                     .fontWeight(.bold)
             }
             .frame(maxWidth: .infinity)
         }

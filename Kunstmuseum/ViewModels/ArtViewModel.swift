@@ -30,7 +30,7 @@ class ArtViewModel: ObservableObject {
     }
 
     private func getArtObjects() async throws -> ArtObjectResponse {
-        let urlString = "https://collectionapi.metmuseum.org/public/collection/v1/search?isHighlight=true&q=geometric"
+        let urlString = "https://collectionapi.metmuseum.org/public/collection/v1/search?isHighlight=true&q=maori"
         
         guard let url = URL(string: urlString) else {
             throw HTTPError.invalidURL
