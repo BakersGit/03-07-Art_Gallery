@@ -8,5 +8,6 @@
 import Foundation
 
 struct ArtObjectResponse: Codable {
+    let total: Int
     let objectIDs: [Int]?
 }

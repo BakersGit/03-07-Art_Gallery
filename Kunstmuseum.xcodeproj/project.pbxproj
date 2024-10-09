@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5D86610E2CB663F2000E6AF8 /* HTTPError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D86610D2CB663F2000E6AF8 /* HTTPError.swift */; };
 		5DB062F92CB5521900B4C1D3 /* Sunflower.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DB062F82CB5521900B4C1D3 /* Sunflower.json */; };
 		5DB062FB2CB5524700B4C1D3 /* objectID- 485308.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DB062FA2CB5524700B4C1D3 /* objectID- 485308.json */; };
 		5DB062FD2CB552B300B4C1D3 /* ArtObjectResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB062FC2CB552B300B4C1D3 /* ArtObjectResponse.swift */; };
@@ -19,6 +20,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		5D86610D2CB663F2000E6AF8 /* HTTPError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPError.swift; sourceTree = "<group>"; };
 		5DB062F82CB5521900B4C1D3 /* Sunflower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Sunflower.json; sourceTree = "<group>"; };
 		5DB062FA2CB5524700B4C1D3 /* objectID- 485308.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "objectID- 485308.json"; sourceTree = "<group>"; };
 		5DB062FC2CB552B300B4C1D3 /* ArtObjectResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtObjectResponse.swift; sourceTree = "<group>"; };
@@ -96,11 +98,12 @@
 			isa = PBXGroup;
 			children = (
 				CE75F2702C8B1501001AD0A3 /* KunstmuseumApp.swift */,
-				5DB062F72CB551F700B4C1D3 /* JSON's */,
+				5D86610D2CB663F2000E6AF8 /* HTTPError.swift */,
 				5D529A682CB54E5800E43B77 /* ViewModels */,
 				5D529A672CB54E5300E43B77 /* Models */,
 				5D529A662CB54E4B00E43B77 /* Views */,
 				CE75F2742C8B1502001AD0A3 /* Assets.xcassets */,
+				5DB062F72CB551F700B4C1D3 /* JSON's */,
 				CE75F2762C8B1502001AD0A3 /* Preview Content */,
 			);
 			path = Kunstmuseum;
@@ -190,6 +193,7 @@
 				5DB062FD2CB552B300B4C1D3 /* ArtObjectResponse.swift in Sources */,
 				5DB063192CB55D0400B4C1D3 /* ArtObject.swift in Sources */,
 				CE75F2712C8B1501001AD0A3 /* KunstmuseumApp.swift in Sources */,
+				5D86610E2CB663F2000E6AF8 /* HTTPError.swift in Sources */,
 				5DB0631D2CB568DA00B4C1D3 /* ArtListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
