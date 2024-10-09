@@ -13,27 +13,29 @@ struct ArtListView: View {
     
     var body: some View {
         
-        VStack{
-            List(viewModel.artObjects) { object in
-                HStack{
-                    AsyncImage(url: URL( string: object.primaryImage ?? "" )) { image in
-                        image
-                            .resizable()
-                            .scaledToFit()
-                            .frame(width: 100, height: 100)
-                            .clipShape(RoundedRectangle(cornerRadius: 15))
-                        
-                    }
-                    placeholder: {
-                        ProgressView()
-                    }
-                    Text(object.artistDisplayName)
-                        .font(.subheadline)
-                        .fontWeight(.bold)
-                    Text(object.title)
+ //       Text(object.artistDisplayName)
+  //          .font(.subheadline)
+  //          .fontWeight(.bold)
+        
+        List(viewModel.artObjects) { object in
+            VStack(alignment: .center) {
+                AsyncImage(url: URL( string: object.primaryImage ?? "" )) { image in
+                    image
+                        .resizable()
+                        .scaledToFill()
+                        .frame(width: 220, height: 220)
+                        .clipShape(RoundedRectangle(cornerRadius: 15))
+                    
                 }
+                placeholder: {
+                    ProgressView()
+                }
+                Text(object.title)
+                    .padding(.top, 15)
             }
+            .frame(maxWidth: .infinity)
         }
+        
         .onAppear() {
             Task {
                 viewModel.fetchArt()
