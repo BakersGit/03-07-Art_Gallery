@@ -15,6 +15,7 @@
 		5DB0631B2CB55E6A00B4C1D3 /* ArtViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB0631A2CB55E6A00B4C1D3 /* ArtViewModel.swift */; };
 		5DB0631D2CB568DA00B4C1D3 /* ArtListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB0631C2CB568DA00B4C1D3 /* ArtListView.swift */; };
 		5DB321562CB6A84B00080F2E /* ArtDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB321552CB6A84B00080F2E /* ArtDetailView.swift */; };
+		5DB321582CB6B6CB00080F2E /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB321572CB6B6CB00080F2E /* FavoritesView.swift */; };
 		CE75F2712C8B1501001AD0A3 /* KunstmuseumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F2702C8B1501001AD0A3 /* KunstmuseumApp.swift */; };
 		CE75F2752C8B1502001AD0A3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE75F2742C8B1502001AD0A3 /* Assets.xcassets */; };
 		CE75F2782C8B1502001AD0A3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE75F2772C8B1502001AD0A3 /* Preview Assets.xcassets */; };
@@ -29,6 +30,7 @@
 		5DB0631A2CB55E6A00B4C1D3 /* ArtViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtViewModel.swift; sourceTree = "<group>"; };
 		5DB0631C2CB568DA00B4C1D3 /* ArtListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtListView.swift; sourceTree = "<group>"; };
 		5DB321552CB6A84B00080F2E /* ArtDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtDetailView.swift; sourceTree = "<group>"; };
+		5DB321572CB6B6CB00080F2E /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
 		CE75F26D2C8B1501001AD0A3 /* Kunstmuseum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kunstmuseum.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE75F2702C8B1501001AD0A3 /* KunstmuseumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KunstmuseumApp.swift; sourceTree = "<group>"; };
 		CE75F2742C8B1502001AD0A3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -50,6 +52,7 @@
 			isa = PBXGroup;
 			children = (
 				5DB0631C2CB568DA00B4C1D3 /* ArtListView.swift */,
+				5DB321572CB6B6CB00080F2E /* FavoritesView.swift */,
 				5DB321552CB6A84B00080F2E /* ArtDetailView.swift */,
 			);
 			path = Views;
@@ -196,6 +199,7 @@
 				5DB321562CB6A84B00080F2E /* ArtDetailView.swift in Sources */,
 				5DB062FD2CB552B300B4C1D3 /* ArtObjectResponse.swift in Sources */,
 				5DB063192CB55D0400B4C1D3 /* ArtObject.swift in Sources */,
+				5DB321582CB6B6CB00080F2E /* FavoritesView.swift in Sources */,
 				CE75F2712C8B1501001AD0A3 /* KunstmuseumApp.swift in Sources */,
 				5D86610E2CB663F2000E6AF8 /* HTTPError.swift in Sources */,
 				5DB0631D2CB568DA00B4C1D3 /* ArtListView.swift in Sources */,

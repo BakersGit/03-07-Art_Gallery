@@ -42,14 +42,20 @@ struct ArtListView: View {
                     .shadow(radius: 4)
                 }
                 .frame(maxWidth: .infinity)
-            }
-        }
-            .onAppear() {
-                Task {
-                    viewModel.fetchArt()
                 
             }
+            
         }
+        .onAppear() {
+            Task {
+                viewModel.fetchArt()
+            }
+        }
+        .scrollContentBackground(.hidden)
+        .background(Image("back2")
+            .resizable()
+            .scaledToFill()
+            .ignoresSafeArea())
     }
 }
 #Preview {

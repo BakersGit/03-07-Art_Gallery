@@ -11,6 +11,11 @@ struct KunstmuseumApp: App {
                         ArtListView()
                     }
                 }
+                Tab("Favorites", systemImage: "star.leadinghalf.filled"){
+                    NavigationStack{
+                        FavoritesView()
+                    }
+                }
             }
         }
     }

@@ -21,7 +21,7 @@ struct ArtDetailView: View {
                     .frame(maxWidth: 350, maxHeight: 350)
                     .padding()
                     .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.gray.opacity(0.3), Color.white]), startPoint: .topTrailing, endPoint: .bottomLeading)))
-                    .shadow(radius: 4)
+                    .shadow(radius: 7)
             } placeholder: {
                 ProgressView()
             }
