@@ -10,6 +10,10 @@ import SwiftUI
 
 struct ArtDetailView: View {
     
+    @State private var isActive: Bool = false
+    
+    @EnvironmentObject var viewmodel: ArtViewModel
+    
     let artObject: ArtObject
     
     var body: some View {
@@ -44,9 +48,28 @@ struct ArtDetailView: View {
                 .font(.body)
                 .padding([.leading, .trailing], 20)
                 .padding(.top, 10)
+                .padding(.bottom, 10)
                 .frame(maxWidth: 350)
             
+            Button {
+                viewmodel.addOrRemove(object: artObject)
+                isActive = true
+                
+            } label: {
+                Image(systemName: isActive ? "heart.fill" : "heart")
+                    .foregroundColor(isActive ? .red : .gray)
+            }
+            
         }
+        .onAppear() {
+            if viewmodel.favoriteArtObjects.contains(where: { $0.id == artObject.id})
+            {
+                isActive = true
+            } else {
+                isActive = false
+            }
+        }
+        .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.brown, Color.gray.opacity(0.8)]), startPoint: .topLeading, endPoint: .bottomLeading)).ignoresSafeArea(edges: .top))
         Spacer()
             .navigationTitle("Art Details")
     }

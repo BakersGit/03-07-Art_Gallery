@@ -10,16 +10,17 @@ import SwiftUI
 
 struct FavoritesView: View {
     
-    var favoriteArtObjects: [ArtObject] = []
+    @EnvironmentObject var viewModel: ArtViewModel
+    
     
     var body: some View {
-           VStack {
-               if favoriteArtObjects.isEmpty {
+           VStack(alignment: .center) {
+               if viewModel.favoriteArtObjects.isEmpty {
                    Text("No Favorites yet")
                    
                } else {
                    
-                   List(favoriteArtObjects) { object in
+                   List(viewModel.favoriteArtObjects) { object in
                        Text(object.title)
                        Text(object.artistDisplayName)
 

@@ -3,6 +3,8 @@ import SwiftUI
 @main
 struct KunstmuseumApp: App {
     
+    @StateObject var viewmodel = ArtViewModel()
+    
     var body: some Scene {
         WindowGroup {
             TabView {
@@ -17,6 +19,7 @@ struct KunstmuseumApp: App {
                     }
                 }
             }
+            .environmentObject(viewmodel)
         }
     }
 }

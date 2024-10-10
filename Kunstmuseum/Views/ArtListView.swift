@@ -42,22 +42,17 @@ struct ArtListView: View {
                     .shadow(radius: 4)
                 }
                 .frame(maxWidth: .infinity)
-                
-            }
-            
-        }
-        .onAppear() {
-            Task {
-                viewModel.fetchArt()
+                .navigationTitle("Gallery")
             }
         }
-        .scrollContentBackground(.hidden)
-        .background(Image("back2")
-            .resizable()
-            .scaledToFill()
-            .ignoresSafeArea())
+        .task {
+            viewModel.fetchArt()
+        }
     }
 }
+ //       .scrollContentBackground(.hidden)
+ //       .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.brown, Color.gray.opacity(0.8)]), startPoint: .topLeading, endPoint: .bottomLeading)).ignoresSafeArea(edges: .top))
+
 #Preview {
     ArtListView()
 }
