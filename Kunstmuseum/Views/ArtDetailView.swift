@@ -30,6 +30,7 @@ struct ArtDetailView: View {
                 ProgressView()
             }
             .padding()
+            
             Text(artObject.artistDisplayName.isEmpty ? "- Artist unknown -" : "- \(artObject.artistDisplayName) -")
                 .font(.footnote)
                 .padding([.leading, .trailing], 20)
@@ -53,8 +54,9 @@ struct ArtDetailView: View {
             
             Button {
                 viewmodel.addOrRemove(object: artObject)
-                isActive = true
-                
+                if isActive == true {isActive = false
+                } else {
+                    isActive = true }
             } label: {
                 Image(systemName: isActive ? "heart.fill" : "heart")
                     .foregroundColor(isActive ? .red : .gray)
