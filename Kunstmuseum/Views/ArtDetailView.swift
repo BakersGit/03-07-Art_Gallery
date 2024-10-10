@@ -71,8 +71,27 @@ struct ArtDetailView: View {
                 isActive = false
             }
         }
+        
         .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.brown, Color.gray.opacity(0.8)]), startPoint: .topLeading, endPoint: .bottomLeading)).ignoresSafeArea(edges: .top))
         Spacer()
             .navigationTitle("Art Details")
     }
 }
+
+/* Toolbar statt button? 
+ .toolbar {
+          ToolbarItem(placement: .navigationBarTrailing) {
+              Button(action: {
+                  if viewmodel.favoriteArtObjects.contains(where: { $0.id == artObject.id})
+                  {
+                      isActive = true
+                  } else {
+                      isActive = false
+                  }
+              }) {
+                  Image(systemName: isActive ? "heart.fill" : "heart")
+                      .foregroundColor(isActive ? .red : .gray)
+              }
+          }
+      }
+ */

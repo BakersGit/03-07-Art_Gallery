@@ -48,6 +48,13 @@ struct FavoritesView: View {
                         .frame(maxWidth: .infinity)
                         .navigationTitle("Favorites")
                     }
+                    .swipeActions {
+                        Button(role: .destructive) {
+                            viewModel.removeFavorite(object: object)
+                        } label: {
+                            Label("Remove", systemImage: "trash.fill")
+                        }
+                    }
                 }
             }
         }
