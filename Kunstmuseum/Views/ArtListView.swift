@@ -12,26 +12,34 @@ struct ArtListView: View {
     @EnvironmentObject var viewModel: ArtViewModel
     
     var body: some View {
-     /**
-        TextField("suche.....", text: $viewModel.searchString)
-        Button("Suche") {
-            viewModel.loadSearchResult()
-        }
-        List(viewModel.searchResult) { searchResult in
-            Text(searchResult.title)
-        }
-        */
+        
+        HStack {
+            TextField("Suche", text: $viewModel.searchString )
+                .textFieldStyle(.roundedBorder)
+            Button {
+                viewModel.artObjects.removeAll()
+                Task {
+                    await viewModel.fetchArt()
+                }
+                
+            } label: {
+                Image(systemName: "magnifyingglass")
+            }
+
+            }.buttonStyle(.borderedProminent)
+                .padding()
         
         
         List(viewModel.artObjects) { object in
             NavigationLink(destination: ArtDetailView(artObject: object)) {
                 VStack(alignment: .center) {
+                    Text("Artworks found: \(viewModel.artObjects.count)")
                     VStack{
                         AsyncImage(url: URL( string: object.primaryImageSmall ?? object.primaryImage )) { image in
                             image
                                 .resizable()
                                 .scaledToFit()
-                                .frame(width: 220, height: 220)
+                                .frame(width: 120, height: 120)
                                 .clipShape(RoundedRectangle(cornerRadius: 15))
                             
                         }
@@ -39,12 +47,12 @@ struct ArtListView: View {
                             ProgressView()
                         }
                         Text(object.title)
-                            .frame(maxWidth: 220)
+                            .frame(maxWidth: 200)
                             .padding(.top, 15)
                         Text(object.artistDisplayName.isEmpty ? "- Artist unknown -" : "- \(object.artistDisplayName) -")
                             .font(.subheadline)
                             .fontWeight(.bold)
-                            .frame(maxWidth: 220)
+                            .frame(maxWidth: 200)
                             .padding(.top, 10)
                         
                     }
@@ -56,15 +64,14 @@ struct ArtListView: View {
                 .navigationTitle("Gallery")
             }
         }
-        .onAppear() {
+ /*       .onAppear() {
             Task {
                 viewModel.fetchArt()
             }
         }
+  */
     }
 }
- //       .scrollContentBackground(.hidden)
- //       .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.brown, Color.gray.opacity(0.8)]), startPoint: .topLeading, endPoint: .bottomLeading)).ignoresSafeArea(edges: .top))
 
 #Preview {
     ArtListView()

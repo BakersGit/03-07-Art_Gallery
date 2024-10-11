@@ -4,28 +4,28 @@
 //
 //  Created by Kai Becker on 08.10.24.
 //
-
-//    @Published var searchResult: [ArtObject] = []
-//    @Published var searchString: String = ""
-
 import Foundation
 
-@MainActor
 class ArtViewModel: Observable, ObservableObject {
     
     @Published var artObjects: [ArtObject] = []
     @Published var favoriteArtObjects: [ArtObject] = []
     
+    // @Published var searchResult: [ArtObject] = []
+    @Published var searchString: String = ""
+    
     let repository = ArtRepository()
     
-    func fetchArt () {
-        Task {
-            do {
-                let artObjects = try await repository.fetchArtApi()
+    func fetchArt () async {
+        do {
+            let artObjects = try await repository.fetchArtApi(searchString: searchString)
+            DispatchQueue.main.async{
+                print(artObjects.count)
                 self.artObjects = artObjects
-            } catch {
-                print("Error: \(error)")
             }
+        } catch {
+            print("Error: \(error)")
+            
         }
     }
     

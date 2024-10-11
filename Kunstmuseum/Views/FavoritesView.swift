@@ -18,6 +18,7 @@ struct FavoritesView: View {
             } else {
                 
                 List(viewModel.favoriteArtObjects) { object in
+                    Text("Favorites: \(viewModel.favoriteArtObjects.count)")
                     NavigationLink(destination: ArtDetailView(artObject: object)) {
                         VStack(alignment: .center) {
                             VStack{
@@ -25,7 +26,7 @@ struct FavoritesView: View {
                                     image
                                         .resizable()
                                         .scaledToFit()
-                                        .frame(width: 220, height: 220)
+                                        .frame(width: 120, height: 120)
                                         .clipShape(RoundedRectangle(cornerRadius: 15))
                                     
                                 }
@@ -33,12 +34,12 @@ struct FavoritesView: View {
                                     ProgressView()
                                 }
                                 Text(object.title)
-                                    .frame(maxWidth: 220)
+                                    .frame(maxWidth: 200)
                                     .padding(.top, 15)
                                 Text(object.artistDisplayName.isEmpty ? "- Artist unknown -" : "- \(object.artistDisplayName) -")
                                     .font(.subheadline)
                                     .fontWeight(.bold)
-                                    .frame(maxWidth: 220)
+                                    .frame(maxWidth: 200)
                                     .padding(.top, 10)
                             }
                             .padding()

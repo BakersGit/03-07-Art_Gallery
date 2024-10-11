@@ -22,7 +22,7 @@ struct ArtDetailView: View {
                 image
                     .resizable()
                     .scaledToFit()
-                    .frame(maxWidth: 350, maxHeight: 350)
+                    .frame(maxWidth: 360, maxHeight: 350)
                     .padding()
                     .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.gray.opacity(0.3), Color.white]), startPoint: .topTrailing, endPoint: .bottomLeading)))
                     .shadow(radius: 7)
@@ -35,14 +35,14 @@ struct ArtDetailView: View {
                 .font(.footnote)
                 .padding([.leading, .trailing], 20)
                 .padding(.top, 5)
-                .frame(maxWidth: 350)
+                .frame(maxWidth: 360)
             
             Text(artObject.title)
                 .font(.title)
                 .fontWeight(.bold)
                 .padding([.leading, .trailing], 20)
                 .padding(.top, 10)
-                .frame(maxWidth: 350)
+                .frame(maxWidth: 360)
                 .multilineTextAlignment(.center)
             
             Text("Medium: \(artObject.objectName)\nDepartment: \(artObject.department)\nAccess: \(artObject.accessionYear)")
@@ -50,8 +50,13 @@ struct ArtDetailView: View {
                 .padding([.leading, .trailing], 20)
                 .padding(.top, 10)
                 .padding(.bottom, 10)
-                .frame(maxWidth: 350)
+                .frame(maxWidth: 360)
             
+        }
+        .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.brown, Color.gray.opacity(0.8)]), startPoint: .topLeading, endPoint: .bottomLeading)).ignoresSafeArea(edges: .top))
+        Spacer()
+        .navigationTitle("Art Details")
+        .toolbar {
             Button {
                 viewmodel.addOrRemove(object: artObject)
                 if isActive == true {isActive = false
@@ -59,9 +64,8 @@ struct ArtDetailView: View {
                     isActive = true }
             } label: {
                 Image(systemName: isActive ? "heart.fill" : "heart")
-                    .foregroundColor(isActive ? .red : .gray)
+                    .foregroundColor(isActive ? .red : .black)
             }
-            
         }
         .onAppear() {
             if viewmodel.favoriteArtObjects.contains(where: { $0.id == artObject.id})
@@ -71,27 +75,17 @@ struct ArtDetailView: View {
                 isActive = false
             }
         }
-        
-        .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.brown, Color.gray.opacity(0.8)]), startPoint: .topLeading, endPoint: .bottomLeading)).ignoresSafeArea(edges: .top))
-        Spacer()
-            .navigationTitle("Art Details")
     }
 }
 
-/* Toolbar statt button? 
- .toolbar {
-          ToolbarItem(placement: .navigationBarTrailing) {
-              Button(action: {
-                  if viewmodel.favoriteArtObjects.contains(where: { $0.id == artObject.id})
-                  {
-                      isActive = true
-                  } else {
-                      isActive = false
-                  }
-              }) {
-                  Image(systemName: isActive ? "heart.fill" : "heart")
-                      .foregroundColor(isActive ? .red : .gray)
-              }
-          }
-      }
+/* Button statt toolbar?
+ Button {
+ viewmodel.addOrRemove(object: artObject)
+ if isActive == true {isActive = false
+ } else {
+ isActive = true }
+ } label: {
+ Image(systemName: isActive ? "heart.fill" : "heart")
+ .foregroundColor(isActive ? .red : .black)
+ }
  */
