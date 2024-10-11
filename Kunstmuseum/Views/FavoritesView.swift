@@ -17,8 +17,8 @@ struct FavoritesView: View {
                 
             } else {
                 
+                Text("Favorites: \(viewModel.favoriteArtObjects.count)")
                 List(viewModel.favoriteArtObjects) { object in
-                    Text("Favorites: \(viewModel.favoriteArtObjects.count)")
                     NavigationLink(destination: ArtDetailView(artObject: object)) {
                         VStack(alignment: .center) {
                             VStack{

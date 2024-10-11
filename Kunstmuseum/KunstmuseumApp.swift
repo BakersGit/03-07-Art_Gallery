@@ -3,11 +3,16 @@ import SwiftUI
 @main
 struct KunstmuseumApp: App {
     
-    @ObservedObject var viewModel = ArtViewModel()
+    @StateObject var viewModel = ArtViewModel()
     
     var body: some Scene {
         WindowGroup {
             TabView {
+                Tab("Home", systemImage: "homekit"){
+                    NavigationStack{
+                        HomeView()
+                    }
+                }
                 Tab("ArtList", systemImage: "photo.artframe"){
                     NavigationStack{
                         ArtListView()

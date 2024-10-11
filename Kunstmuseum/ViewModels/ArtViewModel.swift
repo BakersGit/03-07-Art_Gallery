@@ -6,23 +6,21 @@
 //
 import Foundation
 
+@MainActor
 class ArtViewModel: Observable, ObservableObject {
     
     @Published var artObjects: [ArtObject] = []
     @Published var favoriteArtObjects: [ArtObject] = []
-    
-    // @Published var searchResult: [ArtObject] = []
     @Published var searchString: String = ""
     
     let repository = ArtRepository()
     
-    func fetchArt () async {
+    func fetchArt () async throws {
         do {
             let artObjects = try await repository.fetchArtApi(searchString: searchString)
-            DispatchQueue.main.async{
                 print(artObjects.count)
                 self.artObjects = artObjects
-            }
+            
         } catch {
             print("Error: \(error)")
             
