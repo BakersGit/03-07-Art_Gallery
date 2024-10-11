@@ -9,9 +9,19 @@ import SwiftUI
 
 struct ArtListView: View {
     
-    @StateObject var viewModel = ArtViewModel()
+    @EnvironmentObject var viewModel: ArtViewModel
     
     var body: some View {
+     /**
+        TextField("suche.....", text: $viewModel.searchString)
+        Button("Suche") {
+            viewModel.loadSearchResult()
+        }
+        List(viewModel.searchResult) { searchResult in
+            Text(searchResult.title)
+        }
+        */
+        
         
         List(viewModel.artObjects) { object in
             NavigationLink(destination: ArtDetailView(artObject: object)) {
@@ -36,6 +46,7 @@ struct ArtListView: View {
                             .fontWeight(.bold)
                             .frame(maxWidth: 220)
                             .padding(.top, 10)
+                        
                     }
                     .padding()
                     .background(RoundedRectangle(cornerRadius: 15).fill(LinearGradient(gradient: Gradient(colors: [Color.gray.opacity(0.3), Color.white]), startPoint: .topTrailing, endPoint: .bottomLeading)))
@@ -45,8 +56,10 @@ struct ArtListView: View {
                 .navigationTitle("Gallery")
             }
         }
-        .task {
-            viewModel.fetchArt()
+        .onAppear() {
+            Task {
+                viewModel.fetchArt()
+            }
         }
     }
 }

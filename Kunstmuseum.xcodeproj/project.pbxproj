@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5D850B492CB9141000653A10 /* ArtRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D850B482CB9141000653A10 /* ArtRepository.swift */; };
 		5D86610E2CB663F2000E6AF8 /* HTTPError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D86610D2CB663F2000E6AF8 /* HTTPError.swift */; };
 		5DB062F92CB5521900B4C1D3 /* Sunflower.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DB062F82CB5521900B4C1D3 /* Sunflower.json */; };
 		5DB062FB2CB5524700B4C1D3 /* objectID- 485308.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DB062FA2CB5524700B4C1D3 /* objectID- 485308.json */; };
@@ -22,6 +23,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		5D850B482CB9141000653A10 /* ArtRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtRepository.swift; sourceTree = "<group>"; };
 		5D86610D2CB663F2000E6AF8 /* HTTPError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPError.swift; sourceTree = "<group>"; };
 		5DB062F82CB5521900B4C1D3 /* Sunflower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Sunflower.json; sourceTree = "<group>"; };
 		5DB062FA2CB5524700B4C1D3 /* objectID- 485308.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "objectID- 485308.json"; sourceTree = "<group>"; };
@@ -71,6 +73,7 @@
 			isa = PBXGroup;
 			children = (
 				5DB0631A2CB55E6A00B4C1D3 /* ArtViewModel.swift */,
+				5D850B482CB9141000653A10 /* ArtRepository.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -202,6 +205,7 @@
 				5DB321582CB6B6CB00080F2E /* FavoritesView.swift in Sources */,
 				CE75F2712C8B1501001AD0A3 /* KunstmuseumApp.swift in Sources */,
 				5D86610E2CB663F2000E6AF8 /* HTTPError.swift in Sources */,
+				5D850B492CB9141000653A10 /* ArtRepository.swift in Sources */,
 				5DB0631D2CB568DA00B4C1D3 /* ArtListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
